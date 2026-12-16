@@ -4,7 +4,7 @@
 window.CAPE_ACCOUNT = {
   url: 'https://kclybzrnyjhomhhbnlvv.supabase.co',      // Supabase project URL, like https://abcdefgh.supabase.co
   key: 'sb_publishable_4iEok-mlaF5diwxh3shp_A_zDGgYFGf',      // Supabase publishable key, starts with sb_publishable_
-  buy: 'https://buy.stripe.com/test_14A3cubADbVK3yC2Gt5ZC01',      // Stripe payment link, like https://buy.stripe.com/abc123
+  buy: 'https://buy.stripe.com/3cI4gz3vt5VmdHIfRLc3m02',      // Stripe payment link, like https://buy.stripe.com/abc123
   contact: 'mooxzyzstudios@gmail.com',  // an email address players can reach you on
   reset: false  // change to true once you have set up password reset emails
 };
